@@ -1,0 +1,47 @@
+1. **His Name & Preferred Title**
+   **Silanjan Mukherjee**
+   **First Year Computer Science & Engineering Student**
+
+2. **Branch + College**
+   Computer Science & Engineering (CSE)
+   REVA University, Bengaluru, Karnataka
+
+3. **Short Intro**
+   I am a First Year CSE student at REVA University with a passion for programming, web development, and problem-solving. I am currently learning C, Python, HTML, and CSS while building projects to strengthen my technical skills. My goal is to become a skilled software developer and contribute to innovative technology solutions.
+
+4. **Photo**
+   Profile photo will be provided separately.
+
+5. **Skills**
+
+   * C Programming
+   * Python
+   * HTML
+   * CSS
+   * Canva
+   * Communication Skills
+   * Problem Solving
+
+6. **Projects / Mini Work**
+
+   * Personal Portfolio Website
+   * College Presentation Projects
+   * Basic C Programming Projects
+   * Coding Practice Programs
+
+7. **Achievements / Certifications**
+
+   * Participation in college technical events and workshops
+   * Certifications (to be updated if available)
+
+8. **Contact Links**
+
+   * Email: To be provided
+   * LinkedIn: To be provided
+   * GitHub: To be provided
+
+9. **Style Preference**
+   Modern Student Portfolio
+
+10. **Resume**
+    Resume will be provided later (optional for now).
